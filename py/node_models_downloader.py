@@ -153,9 +153,7 @@ class ModelsDownloaderOfUtils:
 
 
 NODE_CLASS_MAPPINGS = {
-    "ModelsDownloaderOfUtils": ModelsDownloaderOfUtils,
 }
 
 NODE_DISPLAY_NAME_MAPPINGS = {
-    "ModelsDownloaderOfUtils": "Models Downloader",
 }
